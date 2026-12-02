@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Vivek Punia 👋
 
-<!--
-**Vivek-18-10/Vivek-18-10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE (Cyber Security) Student at K.R. Mangalam University
 
-Here are some ideas to get you started:
+## About Me
+- 🌱 Currently learning Python, HTML, CSS and JavaScript.
+- 🔐 Interested in Cybersecurity and Ethical Hacking.
+- 💻 Building projects and improving my programming skills.
+- 🎯 Goal: Become a skilled Cybersecurity Professional.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+- **Languages:** Python, HTML, CSS, JavaScript
+- **Tools:** Git, GitHub, VS Code
+- **Interests:** Cybersecurity, Web Development, Ethical Hacking
+
+## Education
+**B.Tech – Computer Science and Engineering (Cyber Security)**  
+K.R. Mangalam University | 2026–2030
+
+## Connect With Me
+- [LinkedIn](https://www.linkedin.com/in/vivek-punia-7174b2433/)
+- [GitHub](https://github.com/Vivek-18-10)
