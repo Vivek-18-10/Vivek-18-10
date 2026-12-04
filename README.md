@@ -1,22 +1,25 @@
 # Hi, I'm Vivek Punia 👋
 
-🎓 B.Tech CSE (Cyber Security) Student at K.R. Mangalam University
+B.Tech CSE (Cyber Security) student at K.R. Mangalam University.
 
-## About Me
-- 🌱 Currently learning Python, HTML, CSS and JavaScript.
-- 🔐 Interested in Cybersecurity and Ethical Hacking.
-- 💻 Building projects and improving my programming skills.
-- 🎯 Goal: Become a skilled Cybersecurity Professional.
+I'm learning web development, Python, Linux and cybersecurity.
 
-## Technical Skills
-- **Languages:** Python, HTML, CSS, JavaScript
-- **Tools:** Git, GitHub, VS Code
-- **Interests:** Cybersecurity, Web Development, Ethical Hacking
+## Skills
 
-## Education
-**B.Tech – Computer Science and Engineering (Cyber Security)**  
-K.R. Mangalam University | 2026–2030
+| Area | Skills |
+|---|---|
+| Web Development | HTML, CSS, JavaScript |
+| Programming | Python |
+| Version Control | Git, GitHub |
+| Operating Systems | Linux |
+| Study Focus | Cybersecurity |
 
-## Connect With Me
-- [LinkedIn](https://www.linkedin.com/in/vivek-punia-7174b2433/)
+## Projects
+
+- **Developer Portfolio:** My personal portfolio built with HTML and CSS. [View repository](https://github.com/Vivek-18-10/DeveloperPortfolio)
+- **RailEase:** Railway booking website project.
+
+## Connect with me
+
 - [GitHub](https://github.com/Vivek-18-10)
+- [LinkedIn](https://www.linkedin.com/in/vivek-punia-7174b2433/)
